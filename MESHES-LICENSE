@@ -1,57 +1,106 @@
-Proception Mesh Geometry License
+Proception ProHand Mesh Geometry License
 
-Copyright (c) 2025-2026 Proception Inc.
-Website: https://proception.ai
+Copyright (c) 2025-2026 Proception Inc. All rights reserved.
 
-================================================================================
-SCOPE
-================================================================================
+1. SCOPE
 
-This license covers the 3D mesh geometry under assets/meshes/ (all *.obj
-and *.stl files, including both convex and optimized variants), as well as
-mesh geometry embedded inside model files (e.g. USD, FBX), including the
-geometry baked into the USD layers under assets/usd/. The mesh geometry is
-proprietary to Proception Inc. and is NOT covered by the BSD 3-Clause
-License that applies to other components of this repository
-(see LICENSE.txt).
+Covered Material means ProHand mesh geometry in this release, including
+standalone meshes and geometry embedded in MJCF, URDF, USD, FBX or other
+files. It includes geometry retained in conversions and adaptations.
+Code, configuration, model descriptions and documentation remain under the
+BSD 3-Clause License in LICENSE.txt. That license does not cover the geometry
+within a file. A reference to a mesh does not make the reference proprietary.
 
-Below, "mesh geometry" means the geometry itself, whether it is supplied as
-a standalone mesh file or embedded in a model file. A model file that
-embeds it stays BSD-licensed as a model description; the embedded geometry
-within it does not.
+2. REQUEST AND ACCEPT PERMISSION
 
-================================================================================
-GRANT OF LICENSE
-================================================================================
+Before using the Covered Material, email contact@proception.ai. Give your
+name and contact address, organization (or indicate individual use), model
+and version, project purpose, intended outputs and participating organizations.
+Describe any commercial, manufacturing or AI use. Identify the people or
+team who need access. Do not send model files with the request.
 
-The mesh geometry is provided as reference geometry for evaluation and
-reference purposes only. You may download and use it to evaluate and
-simulate the ProHand series of robotic hands.
+A request, acknowledgement, citation or public download does not grant
+permission. Obtain a written grant from an authorized representative of
+Proception Inc. that identifies the approved user or team, model version,
+project, permitted activities, duration and these terms. Accept the terms
+in writing before starting. If acting for an organization, you must have
+authority to accept on its behalf. A separate signed agreement controls to
+the extent of any conflict.
 
-================================================================================
-RESTRICTIONS
-================================================================================
+On written approval and acceptance, Proception Inc. grants the approved
+participants a nonexclusive, nontransferable license to use the Covered
+Material for the activities, project and period in that approval.
 
-Without prior written permission from Proception Inc., you may NOT:
+3. COLLABORATION AND RESULTS
 
-  - use the mesh geometry to develop, manufacture, or reproduce a competing
-    product, including fabricating physical parts from it,
-  - redistribute the mesh geometry or any part of it,
-  - modify the mesh geometry and distribute the modified versions,
-  - incorporate the mesh geometry into a product or commercial offering, or
-  - use the mesh geometry for any commercial purpose.
+For an approved project you may run local simulations, make the necessary
+format conversions and develop compatible controllers within the written
+scope. Keep notices with copies and adaptations. Limit access to approved
+participants who have accepted these terms. Notify Proception of changes
+to the named contact or team roster within the approved organization before
+granting access. Get written approval before adding an organization, changing
+purpose or sharing any Covered Material beyond the approved team.
 
-================================================================================
-NO WARRANTY
-================================================================================
+You may publish findings, non-reconstructable figures and aggregate metrics
+from approved work with attribution to Proception Inc. Cite the model and
+version. The grant does not give Proception ownership of independent work.
+Do not publish files, detailed measurements, datasets or outputs that
+disclose or enable reconstruction of the Covered Material.
 
-THE MESH GEOMETRY IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED.
+4. RESTRICTIONS
 
-================================================================================
-CONTACT
-================================================================================
+Except where applicable law prohibits a restriction, you may not:
 
-For licensing inquiries:
-Email: contact@proception.ai
-Website: https://proception.ai
+  - reverse engineer the Covered Material to recover the underlying hardware
+    design, internal mechanisms, manufacturing dimensions or processes,
+  - use it or information extracted from it to design, build, benchmark for
+    development of, or improve a competing or substitute product, including
+    through another party,
+  - fabricate parts from it, offer it as a service, sublicense, sell,
+    redistribute or publicly mirror it, or
+  - use it for commercial development or deployment.
+
+A separate written authorization from Proception Inc. must expressly
+identify any exception. These restrictions concern use of the Covered
+Material. They do not restrict independent development without that material
+or use of separately licensed BSD code. Proception retains ownership of the
+Covered Material. No patent or trademark license is granted.
+
+5. EXTERNAL AI USE REQUIRES SEPARATE WRITTEN APPROVAL
+
+Do not submit, upload, index, embed or otherwise make Covered Material
+available to an AI system, including any AI agent, coding assistant,
+language model or training service. This applies to local and hosted
+systems, automated repository access, retrieval, training, fine-tuning,
+inference and evaluation. It includes excerpts and derived data that reveal
+the protected content. Ordinary numerical simulation without AI processing
+is outside this clause.
+
+Request express written approval before any such use. Identify the tool
+and provider, specific files or data, purpose, deployment environment,
+access, retention, deletion and any training or reuse by the provider.
+Use only the approved systems and data for the approved purpose. General
+project approval does not include AI use.
+
+This clause applies to external recipients of this release. Proception
+personnel and contractors acting solely on Proception's behalf follow
+Proception's internal authorizations and security policies. This exception
+grants no rights for independent work or for a contractor's other clients.
+
+6. TERM AND END OF USE
+
+Permission ends at expiry or on breach. Stop use and delete copies and
+adaptations when permission ends, except for copies legally required to
+be retained. Protect any retained copy from further use. Restrictions on
+disclosure, redistribution, reconstruction and AI use continue to apply.
+Earlier versions remain subject to the terms under which they were obtained.
+Nothing here limits rights the hosting platform necessarily grants its users
+under its applicable terms of service.
+
+7. NO WARRANTY
+
+THE COVERED MATERIAL IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND,
+INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE OR
+NONINFRINGEMENT. TO THE EXTENT PERMITTED BY LAW, PROCEPTION INC. IS NOT
+LIABLE FOR DAMAGES ARISING FROM ITS USE. VERIFY FIT AND PERFORMANCE
+INDEPENDENTLY BEFORE USING RESULTS ON HARDWARE.

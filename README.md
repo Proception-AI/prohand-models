@@ -1,5 +1,12 @@
 # Table of Contents
 
+**Before using standalone or embedded ProHand geometry**, [request written permission](mailto:contact@proception.ai)
+for your project. Include your name, organization, model version, intended use,
+outputs and collaborators. Wait for written approval and accept the
+[terms](MESHES-LICENSE). AI use, including access by coding assistants or
+other agents, requires separate written approval. Keep the assets out of
+automated AI indexing. See the [BSD terms](LICENSE.txt) for code and documentation.
+
 <toc>
 
 [*Last generated: Sun Jul 26 21:46:48 PDT 2026*]
@@ -176,32 +183,9 @@ We welcome contributions to improve the models, add new features, or enhance doc
 
 ## License
 
-This repository uses a dual license:
-
-- **Code, MJCF/URDF/USD model description, and documentation** are released under the
-  **BSD 3-Clause License** — free for academic, research, **and commercial** use. See
-  [LICENSE.txt](./LICENSE.txt) for the full text.
-- **Mesh geometry** is **proprietary** — © Proception Inc., provided for
-  evaluation and simulation of the ProHand series only. This covers all
-  `*.obj` and `*.stl` files under `assets/meshes/` **and mesh geometry embedded
-  inside model files**, which for the USD models under `assets/usd/` means the
-  geometry baked into the `.usda` layers themselves. Using the geometry to
-  reproduce a competing product, redistribution, modification-and-redistribution,
-  and commercial use require prior written permission. See
-  [MESHES-LICENSE](./MESHES-LICENSE) for the full terms.
-
-The two licenses can meet inside one file: a `.usda` layer carries BSD-licensed
-model description *and* proprietary embedded geometry. Each published layer
-states both sets of terms in a comment header.
-
-For everything BSD-licensed, you may use, modify, redistribute, and build
-products on top of it; the conditions are that the copyright notice and
-disclaimer are preserved and that Proception's name is not used to endorse
-derived products. The software is provided "as is", without warranty of any
-kind.
-
-We welcome research partnerships, commercial collaborations, and contributions.
-Reach out at 📧 **support@proception.ai**.
+Code and model descriptions use the [BSD 3-Clause License](LICENSE.txt).
+The [mesh license](MESHES-LICENSE) covers standalone and embedded geometry,
+including the geometry in USDA layers.
 
 ## Citation
 

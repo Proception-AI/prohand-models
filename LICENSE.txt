@@ -14,13 +14,11 @@ This repository uses different licenses for different components:
    Licensed under the BSD 3-Clause License
    See: BSD 3-CLAUSE LICENSE section below
 
-2. MESH GEOMETRY (assets/meshes/, all *.obj and *.stl files)
+2. MESH GEOMETRY (standalone and embedded in any file)
    Proprietary. Copyright (c) 2025-2026 Proception Inc. All rights reserved.
-   Provided for evaluation and simulation of the ProHand series only.
-   Use of the geometry to develop, manufacture, or reproduce a competing
-   product, redistribution, distribution of modified versions, and
-   commercial use are prohibited without prior written permission.
-   See: MESHES-LICENSE
+   External use requires written project permission. AI processing requires
+   separate written approval. This includes geometry embedded in otherwise
+   BSD-licensed model descriptions. See MESHES-LICENSE.
 
 Any component of this repository not listed above is licensed under the
 BSD 3-Clause License.
