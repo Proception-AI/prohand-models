@@ -1,24 +1,8 @@
 # (c) 2025-2026 Proception Inc. All rights reserved.
-# Proprietary mesh geometry - see MESHES-LICENSE at the repository root.
-#
-# Mesh Geometry License - Proception Simulation Models
-#
-# This 3D mesh geometry is (c) 2025-2026 Proception Inc. ("Proception AI").
-# It is provided as reference geometry for evaluating and simulating the
-# ProHand series of robotic hands. Without prior written permission from
-# Proception Inc., you may NOT:
-#
-#   - use this geometry to develop, manufacture, or reproduce a competing
-#     product, including fabricating physical parts from it,
-#   - redistribute this geometry or any part of it,
-#   - modify this geometry and distribute the modified versions,
-#   - incorporate this geometry into a product or commercial offering, or
-#   - use this geometry for any commercial purpose.
-#
-# THIS GEOMETRY IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
-# OR IMPLIED.
-#
-# For licensing inquiries, contact Proception Inc. at contact@proception.ai.
+# Proprietary ProHand geometry. See MESHES-LICENSE.
+# External use requires written project permission from Proception Inc.
+# Do not redistribute or reverse engineer. AI use needs separate written approval.
+# Report your project and intended use to contact@proception.ai.
 # https://github.com/mikedh/trimesh
 v -0.02156403 0.00881596 -0.01050000
 v -0.02035114 0.01023607 -0.01050000

@@ -1,5 +1,12 @@
 # ProHand Gen2 Power · 2.5 with glove
 
+**Before using standalone or embedded ProHand geometry**, [request written permission](mailto:contact@proception.ai)
+for your project. Include your name, organization, model version, intended use,
+outputs and collaborators. Wait for written approval and accept the
+[terms](MESHES-LICENSE). AI use, including access by coding assistants or
+other agents, requires separate written approval. Keep the assets out of
+automated AI indexing. See the [BSD terms](LICENSE.txt) for code and documentation.
+
 ![Left and right hands wearing the simulated glove](media/gen2.png)
 
 Each hand has 22 degrees of freedom, including two at the wrist. A fitted black knit

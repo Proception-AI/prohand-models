@@ -1,4 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
+<!--
+(c) 2025-2026 Proception Inc. All rights reserved.
+BSD 3-Clause License. See LICENSE.txt.
+For any embedded geometry only:
+Proprietary ProHand geometry. See MESHES-LICENSE.
+External use requires written project permission from Proception Inc.
+Do not redistribute or reverse engineer. AI use needs separate written approval.
+Report your project and intended use to contact@proception.ai.
+-->
 <mujocoinclude model="ASY__RIGHT_HAND_GEN25_ON_FOREARM_GEN1E" name="ASY__RIGHT_HAND_GEN25_ON_FOREARM_GEN1E">
     <!--
     (c) 2025-2026 Proception Inc. All rights reserved.
