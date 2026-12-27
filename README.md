@@ -1,7 +1,9 @@
 # ProHand Models
 
 Choose the model branch for your hand. This page lists the available lines.
-The simulation files and viewer are on each line's branch.
+Each model branch includes simulation files and a viewer.
+The Gen 2.5 MuJoCo examples include two 22-joint hands with fitted knit gloves,
+nail caps and white forearm indicators.
 
 | ProHand Gen1.D | ProHand Gen2 Power · 2.5 with glove |
 | :---: | :---: |
@@ -15,8 +17,7 @@ The simulation files and viewer are on each line's branch.
 git clone --branch release/gen2.5-w-glove --single-branch https://github.com/Proception-AI/prohand-models.git
 ```
 
-For Gen1.D, use `--branch release/gen1`. The [ProHand SDK](https://github.com/Proception-AI/prohand-sdk)
-uses `release/gen2` for Gen2 Power.
+For Gen1.D, use `--branch release/gen1`. See the [ProHand SDK](https://github.com/Proception-AI/prohand-sdk) for device control.
 
 ## License and support
 
