@@ -12,6 +12,7 @@ def main():
     parser = argparse.ArgumentParser(description='View hand models with joint control')
     parser.add_argument('scene', choices=['left', 'right', 'both'],
                         help='Scene to load: left, right, or both hands')
+    parser.add_argument('--variant', choices=['standard', 'manipulation'], default='standard')
     args = parser.parse_args()
 
     # Map scene choice to XML file
@@ -23,6 +24,8 @@ def main():
     }
 
     xml_path = scene_files[args.scene]
+    if args.variant == 'manipulation':
+        xml_path = xml_path.replace('_scene.xml', '_manipulation.xml')
 
     # Load the model
     model = mujoco.MjModel.from_xml_path(xml_path)
