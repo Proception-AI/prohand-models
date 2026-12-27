@@ -1,26 +1,53 @@
-# ProHand Models
+# ProHand Gen2 Power · 2.5 with glove
 
-Choose the model branch for your hand. This page lists the available lines.
-The simulation files and viewer are on each line's branch.
+![Left and right hands wearing the simulated glove](media/gen2.png)
 
-| ProHand Gen1.D | ProHand Gen2 Power · 2.5 with glove |
-| :---: | :---: |
-| ![ProHand Gen1.D](media/gen1.png) | ![Left and right ProHand Gen2 Power with gloves](media/gen2.png) |
-| [`release/gen1`](https://github.com/Proception-AI/prohand-models/tree/release/gen1) | [`release/gen2.5-w-glove`](https://github.com/Proception-AI/prohand-models/tree/release/gen2.5-w-glove) |
-| MJCF, URDF, USD | MJCF, URDF |
+Each hand has 22 degrees of freedom, including two at the wrist. A fitted black knit
+glove surface follows the finger, palm and wrist links in MuJoCo. Rigid shapes determine contact.
 
-## Get the model
+## Open the example
+
+Open `example/scenes/both_hands_scene.xml` in the MuJoCo desktop app.
+Press Space to pause and expand **Joint** on the right to set angles.
+To inspect the rigid links, turn off **Skin** in **Visualization** and enable
+geom group 4 in **Group enable**. The glove has openings at the fingertips.
+
+### Python viewer
+
+From the repository root, use a Python environment with MuJoCo installed.
 
 ```bash
-git clone --branch release/gen2.5-w-glove --single-branch https://github.com/Proception-AI/prohand-models.git
+python -m pip install -r example/requirements.txt
+python example/hand_viewer.py both
 ```
 
-For Gen1.D, use `--branch release/gen1`. The [ProHand SDK](https://github.com/Proception-AI/prohand-sdk)
-uses `release/gen2` for Gen2 Power.
+On macOS use `mjpython example/hand_viewer.py both`. Select `left` or
+`right` for one hand. Move the joint sliders in the viewer to change the pose.
+The example holds the selected pose.
+
+## Model files
+
+| Path | Content |
+| --- | --- |
+| `example/scenes/` | Complete left, right and two-hand MJCF examples |
+| `assets/mjcf/` | Convex and capsule hybrid configuration and chain files |
+| `assets/urdf/` | Left and right URDFs with rigid link surfaces |
+| `assets/meshes/` | Contact hulls and rigid visual surfaces in meters |
+
+Use the configuration and chain files from the same variant together.
+The example scenes use convex contact. For capsule hybrid contact, replace
+`_convex_` with `_capsule_hybrid_` in both include paths for each hand.
+
+The glove is a visual skin. It follows joint motion and does not change
+the contact forces. URDF viewers display separate links. The optimized hand links use closed
+surfaces joined from convex sections. The forearm retains the camera housing.
 
 ## License and support
 
-The code and model descriptions use the [BSD 3-Clause License](LICENSE.txt).
-The geometry has a separate [mesh license](MESHES-LICENSE).
+Code and model descriptions use the [BSD 3-Clause License](LICENSE.txt).
+The [mesh license](MESHES-LICENSE) covers the geometry, including embedded surfaces.
+See [CITATION.cff](CITATION.cff) for citation details.
 
-[Report an issue](https://github.com/Proception-AI/prohand-models/issues) or contact support@proception.ai.
+[ProHand SDK](https://github.com/Proception-AI/prohand-sdk/tree/release/gen2) ·
+[Model index](https://github.com/Proception-AI/prohand-models/tree/main) ·
+support@proception.ai
