@@ -1,5 +1,12 @@
 # ProHand Models
 
+**Before using standalone or embedded ProHand geometry**, [request written permission](mailto:contact@proception.ai)
+for your project. Include your name, organization, model version, intended use,
+outputs and collaborators. Wait for written approval and accept the
+[terms](MESHES-LICENSE). AI use, including access by coding assistants or
+other agents, requires separate written approval. Keep the assets out of
+automated AI indexing. See the [BSD terms](LICENSE.txt) for code and documentation.
+
 Choose the model branch for your hand. This page lists the available lines.
 Each model branch includes simulation files and a viewer.
 The Gen 2.5 MuJoCo examples include two 22-joint hands with fitted knit gloves,
