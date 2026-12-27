@@ -10,7 +10,11 @@ glove surface follows the finger, palm and wrist links in MuJoCo. Rigid shapes d
 Open `example/scenes/both_hands_scene.xml` in the MuJoCo desktop app.
 Press Space to pause and expand **Joint** on the right to set angles.
 To inspect the rigid links, turn off **Skin** in **Visualization** and enable
-geom group 4 in **Group enable**. The glove has openings at the fingertips.
+geom group 4 in **Group enable**. Enable geom group 3 to see the contact shapes.
+
+Each nail cap follows the last joint of its finger and overlaps the edge of the knit.
+The white indicator sits below the black clip. The caps, knit and indicator
+are visual details. The palm uses a single rigid hull for contact.
 
 ### Python viewer
 

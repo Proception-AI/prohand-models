@@ -44,9 +44,9 @@
         <inertial mass="2.4019292" pos="-0.0000202 0.1033821 0.0167693" diaginertia="1.077218e-02 2.860097e-03 1.065339e-02" />
         <geom name="L_left_forearm_gen1e1/visual" class="visual" mesh="gen_2_5_L/optimized/gen1e1" rgba=".098 .098 .098 1" />
         <geom name="L_left_forearm_gen1e1/collision" class="collision" mesh="gen_2_5_L/convex/gen1e1" contype="511" conaffinity="2304" />
-        <site name="L_left_forearm_gen1e1/mountpt_gen1forearm" pos="-0.0000000 -0.0020000 0.0200000" rgba="0 0.9 0.9 0.9" size="0.004" quat="5e-01 5e-01 -5e-01 5e-01" />
+        <site name="L_left_forearm_gen1e1/mountpt_gen1forearm" pos="-0.0000000 -0.0020000 0.0200000" rgba="0 0.9 0.9 0.9" size="0.004" quat="5e-01 5e-01 -5e-01 5e-01" group="4" />
         <camera name="L_wrist_camera" pos="0.0000900 0.2364449 0.0780302" quat="6.427876e-01 7.660444e-01 -4.66328e-15 -3.84969e-15" fovy="96" />
-        <site name="L_wrist_camera" class="site/keypoint" pos="0.0000900 0.2206880 0.0752518" quat="4.66328e-15 3.84969e-15 6.427876e-01 7.660444e-01" />
+        <site name="L_wrist_camera" class="site/keypoint" pos="0.0000900 0.2206880 0.0752518" quat="4.66328e-15 3.84969e-15 6.427876e-01 7.660444e-01" group="4" />
         <body name="L_left_forearm_wrist_base" pos="0.0000000 0.2132000 0.0154500" quat="1e+00 0e+00 5.551e-17 -5.70377e-15">
             <inertial mass="0.0249763" pos="0.0000046 0.0061671 0.0004368" diaginertia="5.728056e-06 1.163974e-05 7.998322e-06" />
             <geom name="L_left_forearm_wrist_base/visual" class="visual" mesh="gen_2_5_L/optimized/wrist_base" rgba=".065 .07 .078 1" group="4" />
@@ -78,10 +78,11 @@
                                 <joint name="L_t2_MCP" axis="0 0 1" pos="0 0 0" range="-5.235988e-01 1.22173e+00" limited="true" damping="0.000523" armature="0.000262" />
                                 <body name="L_left_forearm_thumb_dist" pos="0.0042870 -0.0320000 -0.0000000" quat="10e-01 1.22e-18 -7.2164e-16 1.859e-17">
                                     <inertial mass="0.0110928" pos="0.0009379 -0.0113835 -0.0000963" diaginertia="9.547768e-07 4.81895e-07 8.781411e-07" />
-                                    <geom name="L_left_forearm_thumb_dist/visual" class="visual" mesh="gen_2_5_L/optimized/thumb_dist" rgba=".065 .07 .078 1" />
+                                    <geom name="L_left_forearm_thumb_dist/visual" class="visual" mesh="gen_2_5_L/optimized/thumb_dist" rgba=".065 .07 .078 1" group="4" />
                                     <geom name="L_left_forearm_thumb_dist/collision" class="collision" mesh="gen_2_5_L/convex/thumb_dist" contype="8447" conaffinity="15872" />
-                                    <site name="L_thumb_tip_site" pos="-0.0007025 -0.0282986 -0.0001664" class="site/keypoint" />
+                                    <site name="L_thumb_tip_site" pos="-0.0007025 -0.0282986 -0.0001664" class="site/keypoint" group="4" />
                                     <joint name="L_t3_DIP" axis="0 0 1" pos="0 0 0" range="-7.853982e-01 3.490658e-01" limited="true" damping="4.65e-05" armature="2.33e-05" />
+                                    <geom name="L_thumb_nail" type="mesh" mesh="L_thumb_nail" group="2" contype="0" conaffinity="0" mass="0" rgba=".29 .31 .34 1" />
                                 </body>
                             </body>
                         </body>
@@ -103,10 +104,11 @@
                                 <joint name="L_i2_PIP" axis="0 0 1" pos="0 0 0" range="-7.853982e-01 1.570796e+00" limited="true" damping="0.000184" armature="9.2e-05" />
                                 <body name="L_left_forearm_gen2611_dist" pos="-0.0000000 -0.0200000 -0.0000000" quat="1e+00 1.2843e-16 4.7184e-16 2.506e-17">
                                     <inertial mass="0.0072622" pos="0.0016138 -0.0129989 -0.0003114" diaginertia="5.132707e-07 2.484243e-07 4.933051e-07" />
-                                    <geom name="L_left_forearm_gen2611_dist/visual" class="visual" mesh="gen_2_5_L/optimized/gen2611_dist" rgba=".065 .07 .078 1" />
+                                    <geom name="L_left_forearm_gen2611_dist/visual" class="visual" mesh="gen_2_5_L/optimized/gen2611_dist" rgba=".065 .07 .078 1" group="4" />
                                     <geom name="L_left_forearm_gen2611_dist/collision" class="collision" mesh="gen_2_5_L/convex/gen2611_dist" />
-                                    <site name="L_index_tip_site" pos="0.0023044 -0.0277505 -0.0003882" class="site/keypoint" />
+                                    <site name="L_index_tip_site" pos="0.0023044 -0.0277505 -0.0003882" class="site/keypoint" group="4" />
                                     <joint name="L_i3_DIP" axis="0 0 1" pos="0 0 0" range="0e+00 1.570796e+00" limited="true" damping="3.48e-05" armature="1.74e-05" />
+                                    <geom name="L_index_nail" type="mesh" mesh="L_index_nail" group="2" contype="0" conaffinity="0" mass="0" rgba=".29 .31 .34 1" />
                                 </body>
                             </body>
                         </body>
@@ -128,10 +130,11 @@
                                 <joint name="L_m2_PIP" axis="0 0 1" pos="0 0 0" range="-7.853982e-01 1.570796e+00" limited="true" damping="0.000184" armature="9.2e-05" />
                                 <body name="L_left_forearm_gen2612_dist" pos="-0.0000000 -0.0200000 0.0000000" quat="10e-01 1.3878e-16 4.7184e-16 2.506e-17">
                                     <inertial mass="0.0072622" pos="0.0016138 -0.0129989 -0.0003114" diaginertia="5.132707e-07 2.484243e-07 4.933051e-07" />
-                                    <geom name="L_left_forearm_gen2612_dist/visual" class="visual" mesh="gen_2_5_L/optimized/gen2612_dist" rgba=".065 .07 .078 1" />
+                                    <geom name="L_left_forearm_gen2612_dist/visual" class="visual" mesh="gen_2_5_L/optimized/gen2612_dist" rgba=".065 .07 .078 1" group="4" />
                                     <geom name="L_left_forearm_gen2612_dist/collision" class="collision" mesh="gen_2_5_L/convex/gen2612_dist" />
-                                    <site name="L_middle_tip_site" pos="0.0023044 -0.0277505 -0.0003882" class="site/keypoint" />
+                                    <site name="L_middle_tip_site" pos="0.0023044 -0.0277505 -0.0003882" class="site/keypoint" group="4" />
                                     <joint name="L_m3_DIP" axis="0 0 1" pos="0 0 0" range="0e+00 1.570796e+00" limited="true" damping="3.48e-05" armature="1.74e-05" />
+                                    <geom name="L_middle_nail" type="mesh" mesh="L_middle_nail" group="2" contype="0" conaffinity="0" mass="0" rgba=".29 .31 .34 1" />
                                 </body>
                             </body>
                         </body>
@@ -153,10 +156,11 @@
                                 <joint name="L_r2_PIP" axis="0 0 1" pos="0 0 0" range="-7.853982e-01 1.570796e+00" limited="true" damping="0.000184" armature="9.2e-05" />
                                 <body name="L_left_forearm_dist" pos="-0.0000000 -0.0200000 0.0000000" quat="1e+00 1.3878e-16 4.7184e-16 2.506e-17">
                                     <inertial mass="0.0072622" pos="0.0016138 -0.0129989 -0.0003114" diaginertia="5.132707e-07 2.484243e-07 4.933051e-07" />
-                                    <geom name="L_left_forearm_dist/visual" class="visual" mesh="gen_2_5_L/optimized/gen2613_dist" rgba=".065 .07 .078 1" />
+                                    <geom name="L_left_forearm_dist/visual" class="visual" mesh="gen_2_5_L/optimized/gen2613_dist" rgba=".065 .07 .078 1" group="4" />
                                     <geom name="L_left_forearm_dist/collision" class="collision" mesh="gen_2_5_L/convex/gen2613_dist" />
-                                    <site name="L_ring_tip_site" pos="0.0023044 -0.0277505 -0.0003882" class="site/keypoint" />
+                                    <site name="L_ring_tip_site" pos="0.0023044 -0.0277505 -0.0003882" class="site/keypoint" group="4" />
                                     <joint name="L_r3_DIP" axis="0 0 1" pos="0 0 0" range="0e+00 1.570796e+00" limited="true" damping="3.48e-05" armature="1.74e-05" />
+                                    <geom name="L_ring_nail" type="mesh" mesh="L_ring_nail" group="2" contype="0" conaffinity="0" mass="0" rgba=".29 .31 .34 1" />
                                 </body>
                             </body>
                         </body>
@@ -178,10 +182,11 @@
                                 <joint name="L_p2_PIP" axis="0 0 1" pos="0 0 0" range="-7.853982e-01 1.570796e+00" limited="true" damping="5.24e-05" armature="2.62e-05" />
                                 <body name="L_left_forearm_pinky_dist" pos="-0.0000000 -0.0200000 -0.0000000" quat="1e+00 1.1102e-16 3.0531e-16 -6.895e-17">
                                     <inertial mass="0.0020185" pos="-0.0013338 -0.0100329 0.0000086" diaginertia="1.394342e-07 2.408746e-08 1.351094e-07" />
-                                    <geom name="L_left_forearm_pinky_dist/visual" class="visual" mesh="gen_2_5_L/optimized/pinky_dist" rgba=".065 .07 .078 1" />
+                                    <geom name="L_left_forearm_pinky_dist/visual" class="visual" mesh="gen_2_5_L/optimized/pinky_dist" rgba=".065 .07 .078 1" group="4" />
                                     <geom name="L_left_forearm_pinky_dist/collision" class="collision" mesh="gen_2_5_L/convex/pinky_dist" />
-                                    <site name="L_pinky_tip_site" pos="0.0024258 -0.0274734 0.0000163" class="site/keypoint" />
+                                    <site name="L_pinky_tip_site" pos="0.0024258 -0.0274734 0.0000163" class="site/keypoint" group="4" />
                                     <joint name="L_p3_DIP" axis="0 0 1" pos="0 0 0" range="0e+00 1.570796e+00" limited="true" damping="6.84e-06" armature="3.42e-06" />
+                                    <geom name="L_pinky_nail" type="mesh" mesh="L_pinky_nail" group="2" contype="0" conaffinity="0" mass="0" rgba=".29 .31 .34 1" />
                                 </body>
                             </body>
                         </body>
@@ -189,5 +194,6 @@
                 </body>
             </body>
         </body>
+        <geom name="L_led" mesh="L_led" type="mesh" group="2" contype="0" conaffinity="0" mass="0" material="L_led" />
     </body>
 </mujocoinclude>
